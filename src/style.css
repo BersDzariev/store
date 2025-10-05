@@ -59,5 +59,34 @@ header{
 }
 
 .main-section-bg{
+    position: fixed;
     width: 100%;
+}
+
+.main-section__wrapper{
+    position: absolute;
+    
+}
+
+.main-section__heading{
+    margin-top: 164px;
+    margin-left: 129px;
+    color: rgba(60, 64, 67, 1);
+    font-family: Roboto;
+    font-size: 57px;
+    font-weight: 400;
+    line-height: 68px;
+    letter-spacing: 2px;
+    text-align: left;
+}
+
+.main-section__subheading{
+    color: rgba(60, 64, 67, 1);
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    margin-top: 22px;
+    margin-left: 129px;
 }

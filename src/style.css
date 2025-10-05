@@ -57,3 +57,7 @@ header{
     gap: 24px;
     margin-right: 16px;
 }
+
+.main-section-bg{
+    width: 100%;
+}

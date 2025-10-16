@@ -178,6 +178,16 @@ header{
     line-height: 18px;
     letter-spacing: 0%;
 }
+.device-name{
+    margin-top: 20px;
+    color: rgba(60, 64, 67, 1);
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: left;
+}
 
 .charity-section{
     margin-top: 284px;

@@ -57,13 +57,35 @@ header{
     margin-right: 16px;
 }
 
+.main-section{
+     width: 1530px; 
+     margin: 0 auto; 
+}
+
+.main-section-bg_wrapper{
+    position: relative;
+    height: 720px;
+    overflow: hidden;
+}
+
 .main-section-bg{
-    position: fixed;
+    position: absolute;
+    top: 0;
+    left: 0;
     width: 100%;
+    height: 100%;
+}
+
+.main-section-bg-image{
+    
+    height: 100%;
+    object-fit: cover; /* Ключевое свойство! */
+    object-position: center center;
+    /* Оптимизация производительности */
 }
 
 .main-section__wrapper{
-    position: absolute;
+    position: relative;
     
 }
 
@@ -116,4 +138,8 @@ header{
     letter-spacing: 0%;
     text-align: center;
     margin-left: 26px;
+}
+
+.new-models-section{
+    position: relative;
 }

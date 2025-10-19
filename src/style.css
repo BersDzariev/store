@@ -244,3 +244,56 @@ header{
     letter-spacing: 0%;
 }
 
+.about-new-devices{
+    margin-top: 80px;
+    margin-left: 24px;
+    margin-right: 24px;
+}
+
+.new-device-card{
+    width: 395px;
+    height: 692px;
+    border-radius: 28px;
+    background: rgba(233, 227, 219, 1);
+}
+
+.new-device-name{
+    padding-top: 20px;
+    color: rgba(60, 64, 67, 1);
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0.1px;
+    text-align: center;
+}
+
+.about-new-device{
+    margin-top: 15px;
+    color: rgba(60, 64, 67, 1);
+    font-family: Roboto;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 48px;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+.learn-more-btn{
+    margin-top: 25px;
+    width: 123px;
+    height: 24px;
+    color: rgba(32, 33, 36, 1);
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    box-sizing: border-box;
+    border: 2px solid rgba(95, 99, 104, 1);
+    border-radius: 4px;
+    margin-left: 136px;
+}
+
+.new-device-card-img{
+    margin-top: 28px;
+}

@@ -250,6 +250,12 @@ header{
     margin-right: 24px;
 }
 
+.new-devices-cards{
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+}
+
 .new-device-card{
     width: 395px;
     height: 692px;

@@ -257,3 +257,10 @@ header{
     letter-spacing: 0.5px;
     text-align: center;
 }
+
+.devices-categories__cards{
+    display: flex;
+    justify-content: center;
+    gap: 23px;
+    margin-top: 43px;
+}

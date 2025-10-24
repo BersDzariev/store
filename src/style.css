@@ -156,6 +156,7 @@ header{
 
 .new-models-cards{
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 24px;
     margin-top: 90px;
@@ -196,6 +197,7 @@ header{
 
 .charity-wrapper{
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
 }
 
@@ -252,6 +254,7 @@ header{
 
 .new-devices-cards{
     display: flex;
+    flex-wrap: wrap;
     gap: 24px;
     justify-content: center;
 }
@@ -306,6 +309,7 @@ header{
 
 .pixel-ads-cards{
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 24px;
     margin-top: 24px;

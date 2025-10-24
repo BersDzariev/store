@@ -243,3 +243,17 @@ header{
     line-height: 24px;
     letter-spacing: 0%;
 }
+
+.devices-categories{
+    margin-top: 119px;
+}
+
+.devices-categories__heading{
+    color: rgba(60, 64, 67, 1);
+    font-family: Roboto;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 48px;
+    letter-spacing: 0.5px;
+    text-align: center;
+}

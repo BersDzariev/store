@@ -373,3 +373,38 @@ header{
 .pixel-card-man-img{
     margin-top: 72px;
 }
+
+
+.devices-categories{
+    margin-top: 119px;
+}
+
+.devices-categories__heading{
+    color: rgba(60, 64, 67, 1);
+    font-family: Roboto;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 48px;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+.devices-categories__cards{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 23px;
+    margin-top: 43px;
+}
+
+.devices-category_card-name{
+    display: block;
+    margin-top: 25px;
+    color: rgba(25, 103, 210, 1);
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0.25px;
+    text-align: center;
+}

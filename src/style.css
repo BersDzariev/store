@@ -432,8 +432,7 @@ header{
 .earbuds-card{
     width: 604px;
     height: 733px;
-    border-radius: 28px;
-    border-radius: 28px;
+    border-radius: 28px 28px 0 0;
     background: rgba(231, 235, 238, 1);
 }
 

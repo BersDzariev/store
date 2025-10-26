@@ -410,7 +410,7 @@ header{
 }
 
 .sustainability-to-work{
-    margin-top: 160px;
+    padding-top: 160px;
 }
 
 .sustainability-to-work-wrapper{
@@ -421,7 +421,7 @@ header{
 }
 
 .sustainability-to-work-heading{
-    margin-top: 189px;
+    padding-top: 189px;
     color: rgba(60, 64, 67, 1);
     font-family: Roboto;
     font-size: 40px;

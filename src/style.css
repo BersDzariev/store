@@ -415,4 +415,46 @@ header{
 
 .sustainability-to-work-wrapper{
     display: flex;
+    justify-content: center;
+    gap: 129px;
+}
+
+.sustainability-to-work-heading{
+    margin-top: 189px;
+    color: rgba(60, 64, 67, 1);
+    font-family: Roboto;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 48px;
+    letter-spacing: 0.5px;
+    text-align: left; 
+
+}
+
+.sustainability-to-work-text{
+    margin-top: 19px;
+    color: rgba(60, 64, 67, 1);
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+
+.sustainability-to-work-btn{
+    margin-top: 22px;
+    width: 128px;
+    height: 40px;
+    box-sizing: border-box;
+    border: 2px solid rgba(60, 64, 67, 1);
+    border-radius: 4px;
+    color: rgba(60, 64, 67, 1);
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
 }

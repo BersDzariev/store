@@ -550,3 +550,23 @@ header{
     letter-spacing: 0%;
     text-align: left;
 }
+
+.social-media-and-privacy{
+   
+    margin-top: 71px;
+}
+
+.social-media-and-privacy-line{
+    margin-left: auto;
+    margin-right: auto;
+    width: 1088px;
+    height: 1px;
+    background: rgba(242, 242, 242, 1);
+}
+
+.social-media{
+    display: flex;
+    margin-top: 16px;
+    margin-left: 96px;
+    gap: 16px;
+}

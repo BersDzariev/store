@@ -531,3 +531,69 @@ header{
     letter-spacing: 0%;
     text-align: center;
 }
+
+.register-section{
+    padding-top: 140px;
+}
+
+.tag-icon{
+    display: block;
+  margin: 0 auto;
+
+}
+
+
+.register-text{
+    margin-top: 16px;
+    color: rgba(60, 64, 67, 1);
+    font-family: Roboto;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 40px;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+.register-btn{
+    display: block;
+    margin-top: 42px;
+    margin-left: auto; 
+    margin-right: auto;
+    width: 174px;
+    height: 24px;
+    box-sizing: border-box;
+    border: 2px solid rgba(95, 99, 104, 1);
+    border-radius: 4px;
+    color: rgba(32, 33, 36, 1);
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+
+.email-log-in{
+    margin-top: 28px;
+    color: rgba(25, 103, 210, 1);
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+    display: block;
+    text-align: center;
+}
+
+.monthly-payment__wrapper{
+
+}
+
+.monthly-payment-text{
+    margin-top: 118px;
+    text-align: center;
+    color: rgba(60, 64, 67, 1);
+    font-family: Roboto;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+}

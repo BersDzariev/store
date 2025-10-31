@@ -552,8 +552,13 @@ header{
 }
 
 .social-media-and-privacy{
-   
     margin-top: 71px;
+}
+
+.social-media-and-privacy__wrapper{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
 }
 
 .social-media-and-privacy-line{
@@ -566,7 +571,25 @@ header{
 
 .social-media{
     display: flex;
-    margin-top: 16px;
     margin-left: 96px;
     gap: 16px;
+}
+
+.privacy-navs__wrapper{
+    display: flex;
+    gap: 40px;
+}
+
+.privacy-navs{
+    display: flex;
+    gap: 40px;
+}
+
+.country{
+    display: flex;
+    align-items: center;
+}
+
+.country-name{
+    margin-left: 12px;
 }

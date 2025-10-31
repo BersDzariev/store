@@ -531,3 +531,22 @@ header{
     letter-spacing: 0%;
     text-align: center;
 }
+
+.footer-navs_wrapper{
+    display: flex;
+    justify-content: end;
+    padding-right: 153px;
+    gap: 72px;
+}
+
+.footer-nav{
+    display: block;
+    margin-top: 24px;
+    color: rgba(60, 64, 67, 1);
+    font-family: Arial;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 0%;
+    text-align: left;
+}
